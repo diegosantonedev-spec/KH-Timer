@@ -1,4 +1,4 @@
-# KH TIMER - KINGDOM HALL TIMER
+# KH TIMER™ - KINGDOM HALL TIMER
 
 **OFFICIAL VERSION 3.2.3**  
 
@@ -6,7 +6,7 @@
 
 ## Description
 
-KH Timer is an advanced software for managing time and activities during meetings and assemblies in Kingdom Halls.
+KH Timer™ is an advanced software for managing time and activities during meetings and assemblies in Kingdom Halls.
 
 
 ## System Requirements
