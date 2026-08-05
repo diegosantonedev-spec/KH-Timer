@@ -58,3 +58,9 @@ Updates will be published on the official GitHub repository:
 
 To report bugs or request improvements, please write to this email: **khtsoftware@gmail.com**  
 > *Developed and tested by Diego Santone and Donato Perrone.*
+
+---
+
+**Legal Notices:**
+* 📜 [Software License (LICENSE.md)](./LICENSE.md)
+* 🔏 [Trademark & Branding Guidelines (BRANDING/TRADEMARK.md)](./BRANDING/TRADEMARK.md)
