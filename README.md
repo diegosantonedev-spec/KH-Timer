@@ -1,6 +1,6 @@
 # KH TIMER™ - KINGDOM HALL TIMER
 
-**OFFICIAL VERSION 3.2.3**  
+**OFFICIAL VERSION 3.2.4**  
 
 ---
 
@@ -27,7 +27,7 @@ If you plan to use **projection on a second screen**, it is **strongly recommend
 ## 📥 Download
 
 You can download the latest version of KH Timer here:  
-🔗 [Download KHT_3.2.3_setup.exe](https://github.com/diegoisme-dev/KH-Timer/releases/download/3.2.3/KHT_setup_3.2.3.exe)  
+🔗 [Download KHT_3.2.4_setup.exe](https://github.com/diegoisme-dev/KH-Timer/releases/download/3.2.4/KHT_setup_3.2.4.exe)  
 
 > If the link does not work, please visit the [Releases](https://github.com/diegoisme-dev/KH-Timer/releases) page directly.  
 
@@ -43,6 +43,7 @@ You can download the latest version of KH Timer here:
 - Fixed music auto-stop behavior when current time is already beyond the meeting start threshold.
 - Settings UX improvements: refreshed graphics and Enter-key submit support for key inputs.
 - Documentation consolidation completed for a public-safe, single release report.
+- EULA rules engaged
 
 Total addressed in this cycle: 34 items.
 
