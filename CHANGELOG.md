@@ -2,6 +2,18 @@
 
 All relevant changes to the **KH Timer** project will be documented in this file.
 
+## [3.2.5] - 06-08-2026
+
+### 🟢 Improvements
+- EULA inserted
+
+---
+
+## [3.2.4] - 20-05-2026
+
+### 🟢 Fixes
+- Major bug fixed
+
 ---
 
 ## [3.2.3] - 11-05-2026

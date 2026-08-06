@@ -1,6 +1,6 @@
 # KH TIMER™ - KINGDOM HALL TIMER
 
-**OFFICIAL VERSION 3.2.4**  
+**OFFICIAL VERSION 3.2.5**  
 
 ---
 
@@ -14,7 +14,7 @@ KH Timer™ is an advanced software for managing time and activities during meet
 - ☕ **Java 17** installed  
 - 🪟 **Compatible with**: Windows 10 and 11 (32/64 bit)  
 - 💾 **RAM**: at least 4GB  
-- 🗂️ **Disk Space**: 60MB free  
+- 🗂️ **Disk Space**: 100MB free  
 
 ---
 
@@ -27,9 +27,9 @@ If you plan to use **projection on a second screen**, it is **strongly recommend
 ## 📥 Download
 
 You can download the latest version of KH Timer here:  
-🔗 [Download KHT_3.2.4_setup.exe](https://github.com/diegoisme-dev/KH-Timer/releases/download/3.2.4/KHT_setup_3.2.4.exe)  
+🔗 [Download KHT_3.2.5_setup.exe](https://github.com/diegosantonedev-spec/KH-Timer/releases/download/3.2.5/KHT_setup_3.2.5.exe)  
 
-> If the link does not work, please visit the [Releases](https://github.com/diegoisme-dev/KH-Timer/releases) page directly.  
+> If the link does not work, please visit the [Releases](https://github.com/diegosantonedev-spec/KH-Timer/releases) page directly.  
 
 ---
 
@@ -52,7 +52,7 @@ Total addressed in this cycle: 34 items.
 ## Updates
 
 Updates will be published on the official GitHub repository:  
-👉 [https://github.com/diegoisme-dev/KH-Timer](https://github.com/diegoisme-dev/KH-Timer)  
+👉 [https://github.com/diegosantonedev-spec/KH-Timer](https://github.com/diegosantonedev-spec/KH-Timer)  
 
 ---
 
