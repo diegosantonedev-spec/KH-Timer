@@ -1,33 +1,104 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="it">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>KH Timer - Official Website</title>
+    <title>KH Timer™ - Sito Ufficiale | Software Java Audio/Video</title>
+    <meta name="description" content="Sito ufficiale di KH Timer™. Applicazione Java originale, gratuita e sicura per la gestione dei tempi e dei monitor nelle Sale del Regno. Scarica l'ultima release.">
+    <meta name="keywords" content="KH Timer, KHTimer, KH Timer Java, timer sala del regno, audio video timer, KH Timer ufficiale">
+    
+    <link rel="canonical" href="https://diegosantonedev-spec.github.io/KH-Timer/" />
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="KH Timer™ - Sito Ufficiale | Software Java Audio/Video">
+    <meta property="og:description" content="Sito ufficiale di KH Timer™. Applicazione Java originale, gratuita e sicura per la gestione dei tempi e dei monitor nelle Sale del Regno. Scarica l'ultima release.">
+    <meta property="og:url" content="https://diegosantonedev-spec.github.io/KH-Timer/">
+    <meta property="og:type" content="website">
+    
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="KH Timer™ - Sito Ufficiale | Software Java Audio/Video">
+    <meta name="twitter:description" content="Sito ufficiale di KH Timer™. Applicazione Java originale, gratuita e sicura per la gestione dei tempi e dei monitor nelle Sale del Regno.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+    
     <link rel="stylesheet" href="style.css">
+
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "SoftwareApplication",
+            "name": "KH Timer™",
+            "operatingSystem": "Windows, macOS, Linux (Java)",
+            "applicationCategory": "MultimediaApplication",
+            "author": {
+                "@type": "Person",
+                "name": "Diego"
+            },
+            "url": "https://diegosantonedev-spec.github.io/KH-Timer/",
+            "downloadUrl": "https://github.com/diegosantonedev-spec/KH-Timer/releases",
+            "softwareVersion": "2026",
+            "offers": {
+                "@type": "Offer",
+                "price": "0.00",
+                "priceCurrency": "EUR"
+            }
+        }
+    </script>
 </head>
 <body>
-    <div class="header">
-        <img src="background.jpg">
-        <span>
-            <h1>KH Timer</h1>
-            <p>Timer for Jehovah's Witnesses</p>
-            <p>More info <a target="_blank" style="text-decoration: none; color: rgb(167, 120, 255)" href="https://github.com/diegoisme-dev/KH-Timer">here</a></p>
-        </span>
+    <div class="bg-overlay"></div>
+    <div class="bg-image"></div>
+    
+    <header class="navbar">
+        <div class="logo">
+            <img src="logo.png" alt="KH Timer Logo" class="logo-img">
+            <span>KH Timer™</span>
+        </div>
+        <nav>
+            <a href="https://github.com/diegosantonedev-spec/KH-Timer" target="_blank" rel="noopener noreferrer">GitHub Repo</a>
+            <a href="https://github.com/diegosantonedev-spec/KH-Timer/releases" target="_blank" rel="noopener noreferrer">Releases</a>
+        </nav>
+    </header>
 
-        <span>
-            <a href="https://github.com/diegoisme-dev/KH-Timer/releases/download/3.2.5/KHT_setup_3.2.5.exe"><button class="bbh-sans-hegarty-regular">Download</button></a>
-            <h4>Version 3.2.5</h4>
-            <h5>Windows 10/11 x64/86bit</h5>
-        </span>
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>
+                    KH Timer™
+                    <span class="h1-keyword">Software Java Audio/Video</span>
+                </h1>
+                <p class="subtitle">Timer per Jehovah's Witnesses</p>
+                <p class="description">Applicazione Java originale, gratuita e sicura per la gestione dei tempi e dei monitor nelle Sale del Regno. Scarica l'ultima release per Windows.</p>
+                
+                <div class="cta-group">
+                    <a href="https://github.com/diegosantonedev-spec/KH-Timer/releases/download/3.2.5/KHT_setup_3.2.5.exe" class="btn-primary">
+                        <span class="btn-text">Download KHTimer</span>
+                    </a>
+                    <div class="version-info">
+                        <span class="version">Version 3.2.5</span>
+                        <span class="os">Windows 10/11 x64/86bit</span>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-    </div>
-    <div class="release-notes">
-        <h2>What's new in 3.2.5</h2>
-        <ul>
-            <li>EULA inserted</li>
-        </ul>
-        <p></p>
-    </div>
+        <section class="release-notes">
+            <div class="card">
+                <h2>What's new in 3.2.5</h2>
+                <ul>
+                    <li>EULA inserted</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 KH Timer™. Tutti i diritti riservati.</p>
+        <p>Maggiori informazioni sul repository ufficiale <a href="https://github.com/diegosantonedev-spec/KH-Timer" target="_blank" rel="noopener noreferrer">GitHub</a>.</p>
+    </footer>
 </body>
 </html>
