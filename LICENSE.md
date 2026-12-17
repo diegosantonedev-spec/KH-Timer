@@ -3,7 +3,7 @@
 **Software Name**: KH Timer  
 **Author**: Diego  
 **Version**: 2026  
-**Last Update**: August 2026  
+**Last Update**: December 2026  
 
 Copyright © 2025-2026 Diego (diegosantone.dev@gmail.com)
 

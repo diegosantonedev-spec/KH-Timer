@@ -75,11 +75,11 @@
                 <p class="description">Applicazione Java originale, gratuita e sicura per la gestione dei tempi e dei monitor nelle Sale del Regno. Scarica l'ultima release per Windows.</p>
                 
                 <div class="cta-group">
-                    <a href="https://github.com/diegosantonedev-spec/KH-Timer/releases/download/3.2.5/KHT_setup_3.2.5.exe" class="btn-primary">
+                    <a href="https://github.com/diegosantonedev-spec/KH-Timer/releases/download/3.3.1.0/KHT_setup_3.3.1.0.exe" class="btn-primary">
                         <span class="btn-text">Download KHTimer</span>
                     </a>
                     <div class="version-info">
-                        <span class="version">Version 3.2.5</span>
+                        <span class="version">Version 3.3.1.0</span>
                         <span class="os">Windows 10/11 x64/86bit</span>
                     </div>
                 </div>
@@ -88,9 +88,30 @@
 
         <section class="release-notes">
             <div class="card">
-                <h2>What's new in 3.2.5</h2>
+                <h2>What's new in 3.3.1.0</h2>
+                <h3>New Features</h3>
                 <ul>
-                    <li>EULA inserted</li>
+                    <li>Introduced <code>.khtimerschemas</code>, a proprietary ZIP-based file format for importing and exporting custom schemas directly between computers.</li>
+                    <li>Added double-click file association support for <code>.khtimerschemas</code>: KH Timer automatically launches and prompts for confirmation to import the file(s).</li>
+                    <li>Redesigned the web UI of the remote server interface.</li>
+                    <li>Redesigned the Top Bar with more settings and network information, plus a more responsive layout.</li>
+                    <li>Redesigned the program selection section, giving greater prominence to importing the exact program via API while reducing reliance on the standard program.</li>
+                    <li>Updated the startup/splash screen.</li>
+                    <li>Introduced <strong>sleepy-updates</strong>: background software updates designed to avoid interrupting the Timer operator.</li>
+                    <li>Changed versioning scheme from <code>X.X.X</code> to <code>X.X.X.X</code>.</li>
+                </ul>
+                <h3>Fixes</h3>
+                <ul>
+                    <li>Updated a Wrapped feature that prevented the previous year from being displayed correctly.</li>
+                    <li>Fixed an issue that prevented live emergency notifications from appearing.</li>
+                    <li>Permanently removed built-in Assembly and Convention programs, as custom schemas can now be created directly within the software.</li>
+                    <li>Fixed an XSS vulnerability in the HTML of the online timer server.</li>
+                    <li>Fixed a CSV Formula Injection vulnerability in the final times summary export.</li>
+                    <li>Added automatic Windows folder migration on first launch for improved reliability and security.</li>
+                    <li>Updated the behavior of the Status Label (the green/red indicator in the bottom-right corner), fixing reliability issues and removing unnecessary redundancy.</li>
+                    <li>Fixed a bug where custom messages were not displayed in the preview and on the remote server while a song was playing.</li>
+                    <li>Removed the startup GIF.</li>
+                    <li>Minor bug fixes.</li>
                 </ul>
             </div>
         </section>
